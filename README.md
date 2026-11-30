@@ -1,5 +1,12 @@
 # LabelLens — CS663 Project 2
 
+## Final submission documents
+
+- **Documentation report:** [Final LabelLens report (PDF)](docs/LabelLens_Project2_Final_Report.pdf) — updated November 30, 2026; includes dataset documentation, system specifications, training/validation/test results, graphs, examples, and limitations.
+- **Repository 1 — mobile application and backend:** [Cs663Project2](https://github.com/sean10203040/Cs663Project2)
+- **Repository 2 — model development:** [LabelLens-Model-Development](https://github.com/sean10203040/LabelLens-Model-Development) — training notebooks, Gemini fine-tuning, data preparation, evaluation code, saved results, and model artifacts.
+
+
 **Open this folder directly in Android Studio:**
 
 ```text
